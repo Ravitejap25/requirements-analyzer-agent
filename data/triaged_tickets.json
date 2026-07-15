@@ -1,0 +1,38 @@
+[
+  {
+    "issue_id": "DQ-1003",
+    "category": "missing_value",
+    "assigned_severity": "Medium",
+    "routed_team": "Data Quality",
+    "description": "Order 1003 (Initech) is missing a quantity value for Widget A.",
+    "affected_records": ["1003"],
+    "first_response_note": "Data Quality team should confirm whether this was a source-system entry error or an integration drop, and backfill the value."
+  },
+  {
+    "issue_id": "DQ-1006",
+    "category": "negative_quantity",
+    "assigned_severity": "High",
+    "routed_team": "Sales Ops",
+    "description": "Order 1006 (Hooli) has a negative quantity (-3), possibly an unrecorded return.",
+    "affected_records": ["1006"],
+    "first_response_note": "Sales Ops should confirm with the customer whether this represents a return and correct the order record accordingly."
+  },
+  {
+    "issue_id": "DQ-2044",
+    "category": "pricing_anomaly",
+    "assigned_severity": "High",
+    "routed_team": "Finance",
+    "description": "Order 2044 (Acme Corp) unit price for Widget B is 40% below the average price for this product.",
+    "affected_records": ["2044"],
+    "first_response_note": "Finance should verify whether a discount was authorized, and if not, flag for pricing correction."
+  },
+  {
+    "issue_id": "DQ-2051",
+    "category": "duplicate",
+    "assigned_severity": "Low",
+    "routed_team": "Sales Ops",
+    "description": "Order 2051 appears to be a duplicate of order 2049 (same customer, product, and quantity within 2 minutes).",
+    "affected_records": ["2049", "2051"],
+    "first_response_note": "Sales Ops should confirm whether this was an accidental double submission and void the duplicate if so."
+  }
+]
